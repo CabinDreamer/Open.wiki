@@ -1,4 +1,4 @@
-# [Email on Acid](https://www.emailonacid.com/)Email on Acid
+# [Email on Acid](https://www.emailonacid.com/)
 
 ## [Blog](https://www.emailonacid.com/blog/)
 
