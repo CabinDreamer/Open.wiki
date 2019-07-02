@@ -1,1 +1,1 @@
-# [Open Home](https://github.com/CabinDreamer/Open/wiki/)
+### [Open Home](https://github.com/CabinDreamer/Open/wiki/)
